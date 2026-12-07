@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STARFALL DRIFT — Space Exploration</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+  <header>
+    <div class="logo">✦ STARFALL DRIFT</div>
+    <div id="hud">
+      <span>⛽ Fuel <b id="h-fuel">100</b></span>
+      <span>🛡 Hull <b id="h-hull">100</b></span>
+      <span>◆ Data <b id="h-data">0</b></span>
+      <span>⬢ Samples <b id="h-samples">0</b></span>
+      <span>★ Catalogued <b id="h-found">0 / 14</b></span>
+      <span>⏱ <b id="h-time">0:00</b></span>
+    </div>
+  </header>
+  <main>
+    <div id="stage">
+      <canvas id="game" width="960" height="640"></canvas>
+      <canvas id="minimap" width="220" height="165"></canvas>
+      <div id="prompt"></div>
+      <div id="overlay"><h1>STARFALL DRIFT</h1>
+        <p>Pilot the survey ship <i>Meridian</i> across a procedurally-charted sector.<br>
+        Catalogue <b>10 worlds</b>, recover <b>3 ancient artifacts</b>, and return your data before fuel or hull runs out.</p>
+        <p class="keys">W A S D / Arrows — thrust &nbsp;•&nbsp; Mouse — aim &nbsp;•&nbsp; Click — set course<br>
+        E — scan &nbsp;•&nbsp; F — land &amp; collect &nbsp;•&nbsp; Shift — boost (extra fuel)</p>
+        <button id="start">▶ &nbsp;LAUNCH EXPEDITION</button></div>
+    </div>
+    <aside>
+      <h2>Discovery Log</h2><ul id="log"></ul>
+      <h2>Nearest World</h2><div id="target">— fly toward a planet —</div>
+      <h2>Mission</h2><div id="mission">Catalogue 10 worlds<br>Recover 3 artifacts</div>
+    </aside>
+  </main>
+  <footer>Offline • No network • Seeded sector #4217 — every expedition charts the same stars, your route is yours.</footer>
+</div>
+<script src="game.js"></script></body></html>

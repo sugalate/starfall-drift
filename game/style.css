@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;background:#04060f;color:#dbeafe;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+#wrap{max-width:1280px;margin:0 auto;padding:14px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:10px}
+.logo{font-size:24px;font-weight:900;letter-spacing:.18em;color:#7dd3fc;text-shadow:0 0 18px #0ea5e9}
+#hud{display:flex;gap:10px;flex-wrap:wrap}#hud span{background:#0b1226;border:1px solid #1e3a5f;border-radius:999px;padding:6px 12px;font-size:13px}#hud b{color:#fde68a}
+main{display:grid;grid-template-columns:1fr 300px;gap:12px}
+#stage{position:relative;background:#020617;border:1px solid #164e63;border-radius:16px;overflow:hidden;box-shadow:0 0 40px #082f49}
+canvas#game{display:block;width:100%;height:auto}
+#minimap{position:absolute;top:10px;right:10px;background:rgba(2,6,23,.82);border:1px solid #155e75;border-radius:10px}
+#prompt{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(8,47,73,.92);border:1px solid #38bdf8;padding:8px 16px;border-radius:999px;font-weight:700;display:none;white-space:nowrap}
+#overlay{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,rgba(14,116,144,.35),rgba(2,6,23,.94) 65%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+#overlay h1{font-size:44px;letter-spacing:.22em;margin:0 0 10px;color:#e0f2fe;text-shadow:0 0 30px #38bdf8}
+#overlay button{background:linear-gradient(90deg,#0284c7,#7c3aed);color:white;border:0;padding:14px 28px;border-radius:999px;font-size:17px;font-weight:800;cursor:pointer;margin-top:14px}
+.keys{color:#a5f3fc;line-height:1.7}
+aside{background:#0b1226;border:1px solid #1e3a5f;border-radius:16px;padding:14px;max-height:640px;overflow:auto}
+aside h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#7dd3fc;border-bottom:1px solid #1e293b;padding-bottom:6px}
+#log{list-style:none;padding:0;margin:0 0 16px;font-size:13px;line-height:1.45}#log li{padding:7px 8px;border-left:3px solid #38bdf8;background:#0f172a;margin-bottom:6px;border-radius:0 8px 8px 0}#log li.gold{border-color:#f59e0b}#log li.bad{border-color:#ef4444}
+#target,#mission{font-size:14px;line-height:1.6;color:#cbd5e1}
+footer{color:#64748b;font-size:12px;text-align:center;padding:10px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
