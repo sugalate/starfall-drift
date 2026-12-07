@@ -33,7 +33,10 @@ what the bounty screenshots need to show.
 
 ## Layout
 
-- `main.ts` — Node 22 build entry; copies `game/` to `out/`
+- `main.ts` — Node 22 entry program; copies `game/` and `screenshots/` to the
+  output directory and writes `dossier.json` there via `buildDossier`
 - `game/` — `index.html`, `style.css`, `game.js` (the whole game)
-- `vendor/makefun-game.ts` — **PLACEHOLDER, see file — submission blocker**
-- `screenshots/` — to be filled with real captures before submission
+- `vendor/makefun-game.ts` — the official make.fun game framework file,
+  copied unchanged from the competition kit
+- `screenshots/` — four real gameplay captures (launch, approach, scanned,
+  landed)
